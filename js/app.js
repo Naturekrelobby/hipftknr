@@ -146,7 +146,7 @@ const loadExchangeRates = async () => {
   try {
     const currencies = Object.keys(fallbackExchange.cnyToLocal).join(",");
     const response = await fetch(
-      `https://api.frankfurter.app/latest?from=CNY&to=${currencies}`,
+      `https://api.frankfurter.dev/v1/latest?base=CNY&symbols=${currencies}`,
       { cache: "no-store" },
     );
     if (!response.ok) {
