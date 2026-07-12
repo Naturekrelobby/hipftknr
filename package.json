@@ -1,0 +1,11 @@
+{
+  "name": "shipping-cost-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "node --check js/rates.js && node --check js/app.js && node --check tests/rates.test.mjs",
+    "test": "node --test",
+    "start": "python3 -m http.server 4173"
+  }
+}
